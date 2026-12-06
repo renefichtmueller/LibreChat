@@ -2,6 +2,8 @@
 
 ## upstream LibreChat #14152
 
+**December 7, upstream blocker.** GitHub's [run annotation](https://github.com/LibreChat-AI/LibreChat/actions/runs/47713382446) identifies the policy for `pull_request_target` as the reason Quality Decision stopped before starting any jobs at `75a51bd3`. Fourteen other runs require maintainer approval. The PR description links the affected runs.
+
 **December 6, P1.** GitHub reports [PR #14152](https://github.com/LibreChat-AI/LibreChat/pull/14152) mergeable at `75a51bd3c8d4329da35b12b1942508500c4572d2` after merging `dev` at `d0536295`. Resolved conflicts in the navigation test and API endpoint definitions. All 214 focused tests passed, including the navigation and endpoint suites. Direct assertions verified usage pagination and SharePoint parameter encoding. The packages built and the affected static checks passed. The configuration migration suite timed out during MongoDB setup on the first attempt and passed with the original timeout on retry. Await the upstream quality decision and review.
 
 Priority P1. Contributor work complete at `8df8e66d9c4b556a2fb8e7a72be627673d294bea`. Acceptance evidence follows.
